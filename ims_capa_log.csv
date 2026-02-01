@@ -1,0 +1,16 @@
+capa_id,opened_date,category,issue_description,root_cause,corrective_action,owner,due_date,status,closed_date,effectiveness_check_date
+CAPA_001,2025-12-01,Environment,Seal integrity failures exceeded limit,Communication gap,Add checklist / verification step,Operations Manager,2025-12-15,Closed,2025-12-12,2026-01-14
+CAPA_002,2025-06-01,Quality,Complaint: damaged cartons on arrival,Equipment wear / maintenance,Update SOP and retrain staff,Maintenance Lead,2025-06-15,Closed,2025-06-15,2025-07-15
+CAPA_003,2025-11-01,Environment,Waste bins mislabeled in production area,Equipment wear / maintenance,Update SOP and retrain staff,EHS Manager,2025-11-22,In Progress,,
+CAPA_004,2025-06-01,Quality,Near-miss: forklift reversing without spotter,Communication gap,Install visual controls and signage,Maintenance Lead,2025-07-01,In Progress,,
+CAPA_005,2025-02-01,Quality,Calibration overdue discovered in audit,Supplier issue,Add checklist / verification step,Quality Manager,2025-02-22,Open,,
+CAPA_006,2025-06-01,OH&S,Chemical spill kit missing absorbent pads,Equipment wear / maintenance,Install visual controls and signage,Warehouse Supervisor,2025-07-01,Closed,2025-06-24,2025-07-31
+CAPA_007,2025-09-01,Quality,Training records incomplete for new hires,Communication gap,Schedule preventive maintenance,EHS Manager,2025-09-15,In Progress,,
+CAPA_008,2025-08-01,Quality,Noise survey actions not completed,Communication gap,Implement daily area inspection,Quality Manager,2025-08-31,Open,,
+CAPA_009,2025-12-01,OH&S,Energy spike due to air leak,Equipment wear / maintenance,Install visual controls and signage,Quality Manager,2025-12-31,Closed,2025-12-24,2026-01-30
+CAPA_010,2025-09-01,Quality,Label verification step skipped,Insufficient training,Install visual controls and signage,Operations Manager,2025-09-15,Closed,2025-09-12,2025-10-15
+CAPA_011,2025-07-01,Quality,Housekeeping nonconformance in wet area,Poor housekeeping / 5S,Update SOP and retrain staff,Maintenance Lead,2025-07-31,In Progress,,
+CAPA_012,2025-07-01,OH&S,Supplier COA missing for batch,Equipment wear / maintenance,Perform supplier follow-up and audit,Maintenance Lead,2025-07-31,Closed,2025-07-31,2025-08-30
+CAPA_013,2025-06-01,OH&S,Preventive maintenance backlog on line 2,Communication gap,Perform supplier follow-up and audit,Operations Manager,2025-06-15,Closed,2025-06-12,2025-07-15
+CAPA_014,2025-05-01,Quality,Recycling contractor pickup missed,Equipment wear / maintenance,Schedule preventive maintenance,Maintenance Lead,2025-05-31,In Progress,,
+CAPA_015,2025-03-01,OH&S,LOTO procedure not followed during jam clear,Procedure not followed,Install visual controls and signage,EHS Manager,2025-03-31,In Progress,,

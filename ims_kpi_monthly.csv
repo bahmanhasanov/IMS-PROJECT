@@ -1,0 +1,109 @@
+month,kpi_id,kpi_name,category,unit,direction,target_value,actual_value
+2025-01-01,KPI_Q_01,Defect rate (%),Quality,%,lower_is_better,1.5,2.02
+2025-01-01,KPI_Q_02,Customer complaints (count),Quality,count,lower_is_better,6.0,5.0
+2025-01-01,KPI_Q_03,On-time delivery (%),Quality,%,higher_is_better,95.0,95.07
+2025-01-01,KPI_E_01,"Energy use (kWh/1,000 packs)",Environment,kWh per 1k packs,lower_is_better,42.0,43.82
+2025-01-01,KPI_E_02,Packaging waste to landfill (kg),Environment,kg,lower_is_better,900.0,856.89
+2025-01-01,KPI_E_03,Recycling rate (%),Environment,%,higher_is_better,78.0,77.0
+2025-01-01,KPI_S_01,Recordable incidents (count),OH&S,count,lower_is_better,1.0,0.0
+2025-01-01,KPI_S_02,Near-miss reports (count),OH&S,count,higher_is_better,12.0,18.0
+2025-01-01,KPI_S_03,Training completion (%),OH&S,%,higher_is_better,98.0,97.5
+2025-02-01,KPI_Q_01,Defect rate (%),Quality,%,lower_is_better,1.5,1.61
+2025-02-01,KPI_Q_02,Customer complaints (count),Quality,count,lower_is_better,6.0,8.0
+2025-02-01,KPI_Q_03,On-time delivery (%),Quality,%,higher_is_better,95.0,95.42
+2025-02-01,KPI_E_01,"Energy use (kWh/1,000 packs)",Environment,kWh per 1k packs,lower_is_better,42.0,41.73
+2025-02-01,KPI_E_02,Packaging waste to landfill (kg),Environment,kg,lower_is_better,900.0,898.8
+2025-02-01,KPI_E_03,Recycling rate (%),Environment,%,higher_is_better,78.0,77.54
+2025-02-01,KPI_S_01,Recordable incidents (count),OH&S,count,lower_is_better,1.0,2.0
+2025-02-01,KPI_S_02,Near-miss reports (count),OH&S,count,higher_is_better,12.0,14.0
+2025-02-01,KPI_S_03,Training completion (%),OH&S,%,higher_is_better,98.0,98.02
+2025-03-01,KPI_Q_01,Defect rate (%),Quality,%,lower_is_better,1.5,1.89
+2025-03-01,KPI_Q_02,Customer complaints (count),Quality,count,lower_is_better,6.0,3.0
+2025-03-01,KPI_Q_03,On-time delivery (%),Quality,%,higher_is_better,95.0,99.6
+2025-03-01,KPI_E_01,"Energy use (kWh/1,000 packs)",Environment,kWh per 1k packs,lower_is_better,42.0,42.27
+2025-03-01,KPI_E_02,Packaging waste to landfill (kg),Environment,kg,lower_is_better,900.0,854.39
+2025-03-01,KPI_E_03,Recycling rate (%),Environment,%,higher_is_better,78.0,81.92
+2025-03-01,KPI_S_01,Recordable incidents (count),OH&S,count,lower_is_better,1.0,0.0
+2025-03-01,KPI_S_02,Near-miss reports (count),OH&S,count,higher_is_better,12.0,6.0
+2025-03-01,KPI_S_03,Training completion (%),OH&S,%,higher_is_better,98.0,98.02
+2025-04-01,KPI_Q_01,Defect rate (%),Quality,%,lower_is_better,1.5,1.29
+2025-04-01,KPI_Q_02,Customer complaints (count),Quality,count,lower_is_better,6.0,6.0
+2025-04-01,KPI_Q_03,On-time delivery (%),Quality,%,higher_is_better,95.0,97.45
+2025-04-01,KPI_E_01,"Energy use (kWh/1,000 packs)",Environment,kWh per 1k packs,lower_is_better,42.0,43.0
+2025-04-01,KPI_E_02,Packaging waste to landfill (kg),Environment,kg,lower_is_better,900.0,935.75
+2025-04-01,KPI_E_03,Recycling rate (%),Environment,%,higher_is_better,78.0,74.43
+2025-04-01,KPI_S_01,Recordable incidents (count),OH&S,count,lower_is_better,1.0,0.0
+2025-04-01,KPI_S_02,Near-miss reports (count),OH&S,count,higher_is_better,12.0,7.0
+2025-04-01,KPI_S_03,Training completion (%),OH&S,%,higher_is_better,98.0,97.64
+2025-05-01,KPI_Q_01,Defect rate (%),Quality,%,lower_is_better,1.5,1.52
+2025-05-01,KPI_Q_02,Customer complaints (count),Quality,count,lower_is_better,6.0,9.0
+2025-05-01,KPI_Q_03,On-time delivery (%),Quality,%,higher_is_better,95.0,99.7
+2025-05-01,KPI_E_01,"Energy use (kWh/1,000 packs)",Environment,kWh per 1k packs,lower_is_better,42.0,41.3
+2025-05-01,KPI_E_02,Packaging waste to landfill (kg),Environment,kg,lower_is_better,900.0,952.62
+2025-05-01,KPI_E_03,Recycling rate (%),Environment,%,higher_is_better,78.0,77.51
+2025-05-01,KPI_S_01,Recordable incidents (count),OH&S,count,lower_is_better,1.0,0.0
+2025-05-01,KPI_S_02,Near-miss reports (count),OH&S,count,higher_is_better,12.0,12.0
+2025-05-01,KPI_S_03,Training completion (%),OH&S,%,higher_is_better,98.0,99.76
+2025-06-01,KPI_Q_01,Defect rate (%),Quality,%,lower_is_better,1.5,2.2
+2025-06-01,KPI_Q_02,Customer complaints (count),Quality,count,lower_is_better,6.0,4.0
+2025-06-01,KPI_Q_03,On-time delivery (%),Quality,%,higher_is_better,95.0,90.66
+2025-06-01,KPI_E_01,"Energy use (kWh/1,000 packs)",Environment,kWh per 1k packs,lower_is_better,42.0,43.77
+2025-06-01,KPI_E_02,Packaging waste to landfill (kg),Environment,kg,lower_is_better,900.0,917.17
+2025-06-01,KPI_E_03,Recycling rate (%),Environment,%,higher_is_better,78.0,81.19
+2025-06-01,KPI_S_01,Recordable incidents (count),OH&S,count,lower_is_better,1.0,3.0
+2025-06-01,KPI_S_02,Near-miss reports (count),OH&S,count,higher_is_better,12.0,15.0
+2025-06-01,KPI_S_03,Training completion (%),OH&S,%,higher_is_better,98.0,96.23
+2025-07-01,KPI_Q_01,Defect rate (%),Quality,%,lower_is_better,1.5,1.91
+2025-07-01,KPI_Q_02,Customer complaints (count),Quality,count,lower_is_better,6.0,5.0
+2025-07-01,KPI_Q_03,On-time delivery (%),Quality,%,higher_is_better,95.0,94.21
+2025-07-01,KPI_E_01,"Energy use (kWh/1,000 packs)",Environment,kWh per 1k packs,lower_is_better,42.0,41.47
+2025-07-01,KPI_E_02,Packaging waste to landfill (kg),Environment,kg,lower_is_better,900.0,1053.71
+2025-07-01,KPI_E_03,Recycling rate (%),Environment,%,higher_is_better,78.0,76.49
+2025-07-01,KPI_S_01,Recordable incidents (count),OH&S,count,lower_is_better,1.0,1.0
+2025-07-01,KPI_S_02,Near-miss reports (count),OH&S,count,higher_is_better,12.0,8.0
+2025-07-01,KPI_S_03,Training completion (%),OH&S,%,higher_is_better,98.0,96.34
+2025-08-01,KPI_Q_01,Defect rate (%),Quality,%,lower_is_better,1.5,1.26
+2025-08-01,KPI_Q_02,Customer complaints (count),Quality,count,lower_is_better,6.0,4.0
+2025-08-01,KPI_Q_03,On-time delivery (%),Quality,%,higher_is_better,95.0,91.61
+2025-08-01,KPI_E_01,"Energy use (kWh/1,000 packs)",Environment,kWh per 1k packs,lower_is_better,42.0,39.26
+2025-08-01,KPI_E_02,Packaging waste to landfill (kg),Environment,kg,lower_is_better,900.0,994.09
+2025-08-01,KPI_E_03,Recycling rate (%),Environment,%,higher_is_better,78.0,77.75
+2025-08-01,KPI_S_01,Recordable incidents (count),OH&S,count,lower_is_better,1.0,1.0
+2025-08-01,KPI_S_02,Near-miss reports (count),OH&S,count,higher_is_better,12.0,12.0
+2025-08-01,KPI_S_03,Training completion (%),OH&S,%,higher_is_better,98.0,97.35
+2025-09-01,KPI_Q_01,Defect rate (%),Quality,%,lower_is_better,1.5,1.64
+2025-09-01,KPI_Q_02,Customer complaints (count),Quality,count,lower_is_better,6.0,6.0
+2025-09-01,KPI_Q_03,On-time delivery (%),Quality,%,higher_is_better,95.0,92.95
+2025-09-01,KPI_E_01,"Energy use (kWh/1,000 packs)",Environment,kWh per 1k packs,lower_is_better,42.0,45.3
+2025-09-01,KPI_E_02,Packaging waste to landfill (kg),Environment,kg,lower_is_better,900.0,1069.45
+2025-09-01,KPI_E_03,Recycling rate (%),Environment,%,higher_is_better,78.0,75.9
+2025-09-01,KPI_S_01,Recordable incidents (count),OH&S,count,lower_is_better,1.0,1.0
+2025-09-01,KPI_S_02,Near-miss reports (count),OH&S,count,higher_is_better,12.0,8.0
+2025-09-01,KPI_S_03,Training completion (%),OH&S,%,higher_is_better,98.0,97.01
+2025-10-01,KPI_Q_01,Defect rate (%),Quality,%,lower_is_better,1.5,1.63
+2025-10-01,KPI_Q_02,Customer complaints (count),Quality,count,lower_is_better,6.0,3.0
+2025-10-01,KPI_Q_03,On-time delivery (%),Quality,%,higher_is_better,95.0,97.33
+2025-10-01,KPI_E_01,"Energy use (kWh/1,000 packs)",Environment,kWh per 1k packs,lower_is_better,42.0,41.42
+2025-10-01,KPI_E_02,Packaging waste to landfill (kg),Environment,kg,lower_is_better,900.0,1023.67
+2025-10-01,KPI_E_03,Recycling rate (%),Environment,%,higher_is_better,78.0,77.13
+2025-10-01,KPI_S_01,Recordable incidents (count),OH&S,count,lower_is_better,1.0,1.0
+2025-10-01,KPI_S_02,Near-miss reports (count),OH&S,count,higher_is_better,12.0,6.0
+2025-10-01,KPI_S_03,Training completion (%),OH&S,%,higher_is_better,98.0,94.31
+2025-11-01,KPI_Q_01,Defect rate (%),Quality,%,lower_is_better,1.5,1.4
+2025-11-01,KPI_Q_02,Customer complaints (count),Quality,count,lower_is_better,6.0,3.0
+2025-11-01,KPI_Q_03,On-time delivery (%),Quality,%,higher_is_better,95.0,96.01
+2025-11-01,KPI_E_01,"Energy use (kWh/1,000 packs)",Environment,kWh per 1k packs,lower_is_better,42.0,44.8
+2025-11-01,KPI_E_02,Packaging waste to landfill (kg),Environment,kg,lower_is_better,900.0,1010.31
+2025-11-01,KPI_E_03,Recycling rate (%),Environment,%,higher_is_better,78.0,73.78
+2025-11-01,KPI_S_01,Recordable incidents (count),OH&S,count,lower_is_better,1.0,0.0
+2025-11-01,KPI_S_02,Near-miss reports (count),OH&S,count,higher_is_better,12.0,11.0
+2025-11-01,KPI_S_03,Training completion (%),OH&S,%,higher_is_better,98.0,95.36
+2025-12-01,KPI_Q_01,Defect rate (%),Quality,%,lower_is_better,1.5,1.6
+2025-12-01,KPI_Q_02,Customer complaints (count),Quality,count,lower_is_better,6.0,4.0
+2025-12-01,KPI_Q_03,On-time delivery (%),Quality,%,higher_is_better,95.0,97.1
+2025-12-01,KPI_E_01,"Energy use (kWh/1,000 packs)",Environment,kWh per 1k packs,lower_is_better,42.0,43.91
+2025-12-01,KPI_E_02,Packaging waste to landfill (kg),Environment,kg,lower_is_better,900.0,1077.42
+2025-12-01,KPI_E_03,Recycling rate (%),Environment,%,higher_is_better,78.0,75.58
+2025-12-01,KPI_S_01,Recordable incidents (count),OH&S,count,lower_is_better,1.0,1.0
+2025-12-01,KPI_S_02,Near-miss reports (count),OH&S,count,higher_is_better,12.0,14.0
+2025-12-01,KPI_S_03,Training completion (%),OH&S,%,higher_is_better,98.0,97.67

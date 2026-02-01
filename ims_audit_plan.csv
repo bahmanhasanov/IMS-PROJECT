@@ -1,0 +1,11 @@
+process_id,process_name,category,linked_risk_id,risk_level,risk_score,audit_frequency,next_audit_date,auditor_role,audit_scope
+PROC_01,Incoming inspection & supplier management,Quality,RISK_001,High,15,Monthly,2026-03-01,Internal Auditor (QA),Quality controls (ISO 9001-style)
+PROC_02,Packaging line setup & changeover,Quality,RISK_002,Medium,12,Quarterly,2026-05-01,Internal Auditor (EHS),Quality controls (ISO 9001-style)
+PROC_03,Label control & traceability,Quality,RISK_003,Medium,10,Quarterly,2026-05-01,Cross-functional Team,Quality controls (ISO 9001-style)
+PROC_04,Dispatch & transport coordination,Quality,RISK_004,Medium,9,Quarterly,2026-05-01,Internal Auditor (QA),Quality controls (ISO 9001-style)
+PROC_05,Calibration management,Quality,RISK_005,Medium,8,Quarterly,2026-05-01,Cross-functional Team,Quality controls (ISO 9001-style)
+PROC_06,Energy management,Environment,RISK_006,Medium,12,Quarterly,2026-05-01,Internal Auditor (QA),Environmental controls (ISO 14001-style)
+PROC_07,Waste management & segregation,Environment,RISK_007,Medium,9,Quarterly,2026-05-01,Internal Auditor (EHS),Environmental controls (ISO 14001-style)
+PROC_08,Chemical handling & storage,Environment,RISK_008,Medium,8,Quarterly,2026-05-01,Internal Auditor (EHS),Environmental controls (ISO 14001-style)
+PROC_09,Warehouse traffic & forklifts,OH&S,RISK_013,Medium,12,Quarterly,2026-05-01,Internal Auditor (QA),Safety controls (ISO 45001-style)
+PROC_10,Machine safety & guarding / LOTO,OH&S,RISK_012,Medium,10,Quarterly,2026-05-01,Internal Auditor (EHS),Safety controls (ISO 45001-style)

@@ -1,0 +1,16 @@
+risk_id,risk_title,category,likelihood_1_5,impact_1_5,existing_controls,risk_score,risk_level,risk_owner,review_frequency,last_review_date
+RISK_001,Supplier contamination nonconformance,Quality,3,5,"Supplier audits, incoming inspection",15,High,Warehouse Supervisor,Monthly,2025-12-15
+RISK_002,Packaging seal failure on line 2,Quality,3,4,"Preventive maintenance, SPC checks",12,Medium,Quality Manager,Quarterly,2025-12-15
+RISK_003,Labeling error (wrong allergen info),Quality,2,5,"Label verification, barcode scan",10,Medium,EHS Manager,Quarterly,2025-12-15
+RISK_004,Late delivery due to transport disruption,Quality,3,3,"Alternative carriers, buffer stock",9,Medium,Warehouse Supervisor,Quarterly,2025-12-15
+RISK_005,Calibration overdue for critical scale,Quality,2,4,"Calibration schedule, reminders",8,Medium,EHS Manager,Quarterly,2025-12-15
+RISK_006,High energy consumption during peak hours,Environment,4,3,"Shift loads, energy monitoring",12,Medium,Warehouse Supervisor,Quarterly,2025-12-15
+RISK_007,Waste segregation noncompliance,Environment,3,3,"Training, signage, audits",9,Medium,Maintenance Lead,Quarterly,2025-12-15
+RISK_008,Spill of cleaning chemicals,Environment,2,4,"Secondary containment, spill kits",8,Medium,Operations Manager,Quarterly,2025-12-15
+RISK_009,Water overuse in sanitation,Environment,3,3,"Flow restrictors, SOP updates",9,Medium,Warehouse Supervisor,Quarterly,2025-12-15
+RISK_010,Noise exposure above limits,OH&S,3,4,"Hearing protection, noise mapping",12,Medium,EHS Manager,Quarterly,2025-12-15
+RISK_011,Slips/trips in wet area,OH&S,4,3,"Anti-slip mats, housekeeping checks",12,Medium,Quality Manager,Quarterly,2025-12-15
+RISK_012,Machine guarding bypass,OH&S,2,5,"Interlocks, supervision, LOTO",10,Medium,Operations Manager,Quarterly,2025-12-15
+RISK_013,Forklift near-miss in warehouse,OH&S,3,4,"Traffic lanes, speed limits",12,Medium,Warehouse Supervisor,Quarterly,2025-12-15
+RISK_014,Heat stress in summer months,OH&S,3,3,"Hydration breaks, ventilation",9,Medium,Quality Manager,Quarterly,2025-12-15
+RISK_015,Fire from electrical fault,OH&S,2,5,"Electrical inspections, thermography",10,Medium,Quality Manager,Quarterly,2025-12-15
